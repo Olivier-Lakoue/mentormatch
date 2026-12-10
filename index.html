@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+
+	<!-- polices du POC v0 : Manrope (texte) + Montserrat (titres) -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+	<!-- AOS (Animate On Scroll) : animation du bloc des cards -->
+	<!-- feuille de style unique MentorMatch (dont AOS 2.3 en bas) -->
+	<link rel="stylesheet" href="js/MentorMatch_0.css">
+	<title>MentorMatch</title>
+
+</head>
+
+<body style="margin:0; padding:0 1rem; min-height:100vh; font-family:Manrope,Arial,sans-serif; color:#101b44; background:radial-gradient(circle at 12% 25%,rgba(53,186,251,.08),transparent 22%),#f4f7fc;">
+
+	<!-- logo : porté par le bandeau top de _init_Intro -->
+
+	<div id="div_content1" style="width:100%;"></div>
+
+</body>
+</html>
+
+
+				<script src="js/jquery.min.js"></script>
+				<script src="js/_jsLib__HelperFunc_Basics_2025f.min.js"></script>
+
+				<!-- données partagées (copie de _data/POC_data01.json) : avant les libs -->
+				<script src="js/POC_DATA01.js"></script>
+
+				<script src="js/_jsLib_MentorMatch_0c.min.js" type="text/javascript"></script>
+				<script src="js/_jsLib_MentorMatch_Intro_0.min.js" type="text/javascript"></script>
+
+				<!--  -->
+				<script src="js/d3.v3.5.17.min.js"></script>
+				<script src='js/aos2.3_b.min.js'></script>
+
+				<script src="js/vanillatree1b.js"></script>
+
+				<!-- mode dev : classe tableau chargée depuis le global (à recopier dans js/ à l'export) -->
+				<script src="js/_jsClass_jediHTables0c.min.js"></script>
+
+
+<script>
+//==========================================================================
+
+		//---
+		
+
+			var fld_n, fld_p, fld_v, fld_i, fld_t, fld_m, fld_n, fld_o, fld_q;
+			var fld_f, fld_j, fld_l ;
+			var v_min, v_max, v_avg, vmm_lst ;
+			
+			var wrk_lst, wrk_lst1, wrk_lst2, wrk_lst3, i_ex, i_item ;
+			
+			var html_c1, html_c2, html_c3 ; 
+
+
+		//---
+			var D_In_Global = {} ;
+
+		//---
+
+				D_In_Global["UserParams"] = {} ;
+			
+			var UserParams = D_In_Global["UserParams"] ;
+
+
+	
+	//==========================================================================
+
+	jQuery(document).ready(function($) {
+
+				console.log('document.ready > Go !') ;
+
+					AOS.init({ duration: 2500 });
+
+			//=================================================================
+
+					_init_Intro({ div_tgt:"div_content1" }) ;
+
+			//=================================================================
+
+	});
+
+</script>
